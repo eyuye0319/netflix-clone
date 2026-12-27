@@ -9,6 +9,14 @@ The first versions of this site used the real Netflix logo, favicon and name, an
 - **Netlify** suspended the account the site was first deployed on.
 - **Google** then marked the next deployment, on Cloudflare Pages, as a "Dangerous site", so Chrome showed a red phishing warning instead of the app.
 
+**Google Chrome blocking the Cloudflare deployment** (`netflix-clone-bd4.pages.dev`):
+
+![Chrome showing a red "Dangerous site" warning for netflix-clone-bd4.pages.dev](docs/blocked/google-dangerous-site.png)
+
+**The Netlify deployment gone after the account was suspended** (`wubgzer-movies.netlify.app`):
+
+![Netlify "Site not found" page for wubgzer-movies.netlify.app](docs/blocked/netlify-site-not-found.png)
+
 Fake login pages copy a real company's logo and name, and automatic phishing filters cannot tell a school project from a real attack. So I changed the logo and the name: the deployed site is now **Wubgzer Movies**, with its own logo and favicon, no Netflix logos, and no links to netflix.com. The features and the code behind them are the same.
 
 ## Project Overview
