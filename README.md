@@ -2,6 +2,8 @@
 
 A collaborative React-based web application inspired by Netflix. The project recreates the core user interface and movie-browsing experience of Netflix, using movie data from The Movie Database (TMDB) API.
 
+**Live demo:** https://wubgzer-movie.pages.dev
+
 ## Why the deployed site is called Wubgzer Movies
 
 The first versions of this site used the real Netflix logo, favicon and name, and linked to the real netflix.com pages. Two services blocked them:
