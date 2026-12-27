@@ -2,7 +2,14 @@
 
 A collaborative React-based web application inspired by Netflix. The project recreates the core user interface and movie-browsing experience of Netflix, using movie data from The Movie Database (TMDB) API.
 
-The deployed version is branded **Wubgzer Movies**: it uses its own name, logo and favicon and no Netflix logos or links, so it cannot be mistaken for the real service. Browser phishing filters block sites that copy a real company's brand, and an earlier deployment with the original logo was flagged.
+## Why the deployed site is called Wubgzer Movies
+
+The first versions of this site used the real Netflix logo, favicon and name, and linked to the real netflix.com pages. Two services blocked them:
+
+- **Netlify** suspended the account the site was first deployed on.
+- **Google** then marked the next deployment, on Cloudflare Pages, as a "Dangerous site", so Chrome showed a red phishing warning instead of the app.
+
+Fake login pages copy a real company's logo and name, and automatic phishing filters cannot tell a school project from a real attack. So I changed the logo and the name: the deployed site is now **Wubgzer Movies**, with its own logo and favicon, no Netflix logos, and no links to netflix.com. The features and the code behind them are the same.
 
 ## Project Overview
 
