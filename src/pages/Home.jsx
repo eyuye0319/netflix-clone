@@ -5,7 +5,7 @@ import { HOME_ROWS } from "../utility/rowDefinitions.js";
 
 const Home = () => {
   const { data, retry } = useRows(HOME_ROWS);
-  // The banner reuses the "Popular on Netflix" list instead of fetching it again.
+  // The banner reuses the "Popular Series" list instead of fetching it again.
   const originals = data.originals;
 
   return (

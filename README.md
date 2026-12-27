@@ -2,6 +2,8 @@
 
 A collaborative React-based web application inspired by Netflix. The project recreates the core user interface and movie-browsing experience of Netflix, using movie data from The Movie Database (TMDB) API.
 
+The deployed version is branded **Wubgzer Movies**: it uses its own name, logo and favicon and no Netflix logos or links, so it cannot be mistaken for the real service. Browser phishing filters block sites that copy a real company's brand, and an earlier deployment with the original logo was flagged.
+
 ## Project Overview
 
 The Netflix Clone is a group project developed as part of the Evangadi Tech Academy Full Stack Development Bootcamp. It focuses on building a responsive movie-streaming platform interface using modern frontend technologies and collaborative GitHub workflows.
@@ -28,7 +30,7 @@ The Netflix Clone is a group project developed as part of the Evangadi Tech Acad
 - **Trailers** – the Play button opens the title's YouTube trailer in a modal.
 - **My List** – save titles with the `+` button; the list is stored in your browser (`localStorage`).
 - **Search** – search movies and TV shows from the header.
-- Multi-column footer linking to the real Netflix help pages.
+- Footer linking to the source code, TMDB and Evangadi Tech Academy, with a not-affiliated notice.
 
 There is no authentication or user accounts: "Sign out" simply returns to the home page, and the Account page is a placeholder.
 

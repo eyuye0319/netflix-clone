@@ -13,8 +13,17 @@
   /* keeps white text readable over bright backdrops */
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
 }
-.logoImg {
-    width: 150px;
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #f5a524;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: none;
 }
 
 .title {
@@ -115,8 +124,8 @@
     padding-right: 18px;
   }
 
-  .logoImg {
-    width: 110px;
+  .badge {
+    font-size: 13px;
   }
 
   .title {
@@ -156,8 +165,8 @@
     padding-right: 14px;
   }
 
-  .logoImg {
-    width: 85px;
+  .badge {
+    font-size: 11px;
   }
 
   .title {

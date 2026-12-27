@@ -1,4 +1,3 @@
-import logo from "../../assets/image/logo.png";
 import { Link, NavLink, useLocation, useNavigate } from "react-router";
 import { Search, Bell, User, ChevronDown } from "lucide-react";
 import styles from "./Header.module.css";
@@ -73,8 +72,8 @@ const Header = () => {
     >
       <div className={styles.container}>
         {/* logo */}
-        <Link to="/">
-          <img className={styles.logo} src={logo} alt="Netflix Logo" />
+        <Link to="/" className={styles.logo} aria-label="Wubgzer Movies home">
+          WUBGZER<span className={styles.logoAccent}>MOVIES</span>
         </Link>
 
         {/* Mobile Navigation ("Browse ▾" dropdown on tablet & mobile) */}
@@ -206,15 +205,6 @@ const Header = () => {
                 >
                   Account
                 </Link>
-                <a
-                  href="https://help.netflix.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => setIsProfileOpen(false)}
-                  className={styles.profileMenuItem}
-                >
-                  Help Center
-                </a>
                 <hr className={styles.profileMenuDivider} />
                 {/* There is no authentication in this project, so "Sign out"
                     just closes the menu and returns to the home page. */}

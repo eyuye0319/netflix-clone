@@ -1,4 +1,3 @@
-import NetflixBannerImage from "../../assets/image/logo.png";
 import { Play, Plus, Check } from "lucide-react";
 import styles from "./Banner.module.css";
 import { useMemo, useState } from "react";
@@ -38,12 +37,7 @@ const Banner = ({ items = [], loading = false }) => {
       }}
     >
       <div className={styles.contents}>
-        {/* netflix image  */}
-        <img
-          className={styles.logoImg}
-          src={NetflixBannerImage}
-          alt="Netflix Logo"
-        />
+        <p className={styles.badge}>Featured series</p>
 
         {/* title */}
         <h1 className={styles.title}>{movie ? getTitle(movie) : ""}</h1>

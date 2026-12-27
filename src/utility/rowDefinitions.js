@@ -5,10 +5,10 @@ import requests, { languageRequest } from "./requestUrls.js";
 // `media_type` field (everything except /trending/all).
 
 export const HOME_ROWS = [
-  { key: "trending", title: "Netflix Trending", url: requests.fetchTrending },
+  { key: "trending", title: "Trending Now", url: requests.fetchTrending },
   {
     key: "originals",
-    title: "Popular on Netflix",
+    title: "Popular Series",
     url: requests.fetchNetflixOriginals,
     mediaType: "tv",
   },
@@ -23,7 +23,7 @@ export const HOME_ROWS = [
 export const TV_ROWS = [
   { key: "popular", title: "Popular TV Shows", url: requests.fetchPopularTv, mediaType: "tv" },
   { key: "topRated", title: "Top Rated TV Shows", url: requests.fetchTopRatedTv, mediaType: "tv" },
-  { key: "originals", title: "Netflix Originals", url: requests.fetchNetflixOriginals, mediaType: "tv" },
+  { key: "originals", title: "Originals", url: requests.fetchNetflixOriginals, mediaType: "tv" },
   { key: "drama", title: "Drama", url: requests.fetchTvDrama, mediaType: "tv" },
   { key: "comedy", title: "Comedy", url: requests.fetchTvComedy, mediaType: "tv" },
   { key: "animation", title: "Animation", url: requests.fetchTvAnimation, mediaType: "tv" },

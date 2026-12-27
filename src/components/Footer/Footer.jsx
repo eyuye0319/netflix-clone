@@ -1,27 +1,16 @@
-import { FaFacebookF, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
+import { FaGithub } from "react-icons/fa";
 import styles from "./Footer.module.css";
 
-// These point to the real, public Netflix pages (opened in a new tab).
+// Links about this project. Nothing here points at a real streaming service.
 const footerLinks = [
-  { title: "Audio Description", url: "https://www.netflix.com/browse/audio-description" },
-  { title: "Help Centre", url: "https://help.netflix.com" },
-  { title: "Gift Cards", url: "https://www.netflix.com/gift-cards" },
-  { title: "Media Centre", url: "https://media.netflix.com" },
-  { title: "Investor Relations", url: "https://ir.netflix.net" },
-  { title: "Jobs", url: "https://jobs.netflix.com" },
-  { title: "Terms of Use", url: "https://help.netflix.com/legal/termsofuse" },
-  { title: "Privacy", url: "https://help.netflix.com/legal/privacy" },
-  { title: "Legal Notices", url: "https://help.netflix.com/legal/notices" },
-  { title: "Cookie Preferences", url: "https://help.netflix.com/legal/privacy#cookies" },
-  { title: "Corporate Information", url: "https://help.netflix.com/legal/corpinfo" },
-  { title: "Contact Us", url: "https://help.netflix.com/contactus" },
+  { title: "Source code", url: "https://github.com/eyuye0319/netflix-clone" },
+  { title: "Movie data: TMDB", url: "https://www.themoviedb.org" },
+  { title: "Evangadi Tech Academy", url: "https://www.evangadi.com" },
+  { title: "Built by Wubgzer", url: "https://www.wubgzer.dev" },
 ];
 
 const socialIcons = [
-  { icon: <FaFacebookF />, label: "Facebook", url: "https://www.facebook.com/netflixus" },
-  { icon: <FaInstagram />, label: "Instagram", url: "https://www.instagram.com/netflix" },
-  { icon: <FaTwitter />, label: "Twitter", url: "https://twitter.com/netflix" },
-  { icon: <FaYoutube />, label: "YouTube", url: "https://www.youtube.com/netflix" },
+  { icon: <FaGithub />, label: "GitHub", url: "https://github.com/eyuye0319/netflix-clone" },
 ];
 
 function Footer() {
@@ -60,7 +49,11 @@ function Footer() {
         </div>
 
         {/* Copyright */}
-        <p className={styles.copyright}>&copy; 1997-2026 Netflix, Inc.</p>
+        <p className={styles.copyright}>
+          Wubgzer Movies is an educational group project. It is not a real streaming
+          service and is not affiliated with any streaming company. This product uses
+          the TMDB API but is not endorsed or certified by TMDB.
+        </p>
       </div>
     </footer>
   );
